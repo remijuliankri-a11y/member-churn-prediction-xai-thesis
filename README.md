@@ -2,7 +2,7 @@
 
 This repository contains the anonymized code pipeline developed as part of the master thesis:
 
-	**From Prediction to Action: Designing and Evaluating an Explainable ML-Based Artefact for Churn Decision Support in a Professional Association**
+**From Prediction to Action: Designing and Evaluating an Explainable ML-Based Artefact for Churn Decision Support in a Professional Association**
 
 The project demonstrates an end-to-end workflow for membership churn prediction, explainable AI, and dashboard-ready decision support.
 The pipeline covers data extraction, cleaning, point-in-time feature engineering, model training, evaluation, SHAP-based explainability, and export preparation for Power BI.
