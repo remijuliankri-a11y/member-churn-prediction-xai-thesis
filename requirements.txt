@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+xgboost
+shap
+pyodbc
+azure-identity
+openpyxl
+jupyter
+ipykernel
